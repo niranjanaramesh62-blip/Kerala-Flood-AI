@@ -1,0 +1,64 @@
+{
+  "rainfall": {
+    "rows": 53162,
+    "stations": 115,
+    "districts": 15,
+    "start": "2021-01-01 08:00:00",
+    "end": "2025-03-29 08:00:00",
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "missing_rainfall": 0
+  },
+  "cwc_discharge": {
+    "rows": 60729,
+    "stations": 40,
+    "districts": 15,
+    "start": "2021-01-01 08:00:00",
+    "end": "2025-12-31 09:00:00",
+    "years": [
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "missing_water_level": 1038,
+    "missing_discharge": 0
+  },
+  "district_day_integration": {
+    "rainfall_district_days": 10964,
+    "cwc_district_days": 21582,
+    "matched_district_days": 10023,
+    "matched_districts": [
+      "ERNAKULAM",
+      "IDUKKI",
+      "KANNUR",
+      "KASARAGOD",
+      "KOLLAM",
+      "KOTTAYAM",
+      "KOZHIKODE",
+      "MALAPPURAM",
+      "PALAKKAD",
+      "PATHANAMTHITTA",
+      "THIRUVANANTHAPURAM",
+      "THRISSUR",
+      "WAYANAD"
+    ],
+    "unmatched_rainfall_districts": [
+      "ALAPPUZHA"
+    ],
+    "unmatched_cwc_districts": [],
+    "date_start": "2021-01-01 00:00:00",
+    "date_end": "2025-03-29 00:00:00"
+  },
+  "model_readiness": {
+    "valid_join_for_exploratory_district_day_analysis": true,
+    "verified_flood_event_labels_available_in_uploaded_files": false,
+    "supervised_flood_prediction_ready": false
+  }
+}
